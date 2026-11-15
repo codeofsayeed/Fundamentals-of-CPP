@@ -1,5 +1,8 @@
 #include<iostream>
 using namespace std;
+void display() {
+    cout << "Hello";
+}
 int main(){
     /*   //This is a simple C++ program to demonstrate the use of variables and basic arithmetic operations.
 int a=12,b=23, sum=a+b;
